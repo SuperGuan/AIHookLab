@@ -5,19 +5,30 @@ import { Platform, ContentType } from "@/lib/types";
 import { PLATFORMS, CONTENT_TYPES } from "@/lib/constants";
 
 interface InputPanelProps {
-  onGenerate: (params: { topic: string; platform: Platform; contentType: ContentType }) => void;
+  onGenerate: (params: {
+    topic: string;
+    platform: Platform;
+    contentType: ContentType;
+    context?: string;
+  }) => void;
   loading: boolean;
 }
 
 export default function InputPanel({ onGenerate, loading }: InputPanelProps) {
   const [topic, setTopic] = useState("");
+  const [context, setContext] = useState("");
   const [platform, setPlatform] = useState<Platform>("xiaohongshu");
   const [contentType, setContentType] = useState<ContentType>("video");
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!topic.trim() || loading) return;
-    onGenerate({ topic: topic.trim(), platform, contentType });
+    onGenerate({
+      topic: topic.trim(),
+      platform,
+      contentType,
+      context: context.trim().length > 0 ? context.trim() : undefined,
+    });
   };
 
   return (
@@ -72,6 +83,27 @@ export default function InputPanel({ onGenerate, loading }: InputPanelProps) {
             </button>
           ))}
         </div>
+      </div>
+
+      <div>
+        <div className="mb-2 flex items-center justify-between">
+          <label className="block text-sm font-medium text-gray-400">
+            补充信息（可选）
+          </label>
+          <span className={`text-xs ${context.length >= 200 ? "text-yellow-400" : "text-gray-600"}`}>
+            {context.length}/200
+          </span>
+        </div>
+        <textarea
+          value={context}
+          onChange={(e) => setContext(e.target.value)}
+          placeholder="例如：受众、账号定位、产品卖点、语气、禁用词等"
+          className="min-h-[88px] w-full resize-none rounded-xl border border-dark-300 bg-dark-200 px-5 py-4 text-sm
+                     text-gray-100 placeholder-gray-500 outline-none transition-colors
+                     focus:border-accent focus:ring-1 focus:ring-accent"
+          disabled={loading}
+          maxLength={200}
+        />
       </div>
 
       {/* Generate button */}

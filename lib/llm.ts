@@ -1,6 +1,8 @@
-import { HookResult } from "./types";
+import { HookResult, StyleTagId } from "./types";
+import { STYLE_TAGS, LEGACY_STYLE_TO_ID } from "./constants";
 
 const LLM_API_URL = "https://api.deepseek.com/v1/chat/completions";
+const LLM_MODEL = process.env.DEEPSEEK_MODEL?.trim() || "deepseek-v4-flash";
 
 interface ChatMessage {
   role: "system" | "user" | "assistant";
@@ -32,7 +34,7 @@ export async function callLLM(
       Authorization: `Bearer ${apiKey}`,
     },
     body: JSON.stringify({
-      model: "deepseek-v4-flash",
+      model: LLM_MODEL,
       messages,
       temperature: 0.9,
       max_tokens: 4096,
@@ -63,15 +65,38 @@ export async function callLLM(
     throw new Error("API returned invalid or empty array");
   }
 
-  const hooks: HookResult[] = parsed.map(
-    (item: { hook?: string; style?: string; score?: number; reason?: string }, index: number) => ({
+  const allowed = new Set<StyleTagId>(STYLE_TAGS.map((t) => t.id));
+
+  const hooks: HookResult[] = parsed.map((item: any, index: number) => {
+    const rawText = typeof item?.text === "string" ? item.text : item?.hook;
+    const text = typeof rawText === "string" ? rawText.trim() : "";
+
+    const candidate =
+      (typeof item?.styleTagId === "string" ? item.styleTagId : undefined) ??
+      (typeof item?.style === "string" ? LEGACY_STYLE_TO_ID[item.style] : undefined);
+    const styleTagId: StyleTagId = allowed.has(candidate as StyleTagId)
+      ? (candidate as StyleTagId)
+      : "SUSPENSE";
+
+    const rawScore =
+      typeof item?.clickScore === "number"
+        ? item.clickScore
+        : typeof item?.score === "number"
+          ? item.score
+          : 5;
+    const clickScore = Math.max(1, Math.min(10, Math.round(rawScore)));
+
+    const rawRationale = typeof item?.rationale === "string" ? item.rationale : item?.reason;
+    const rationale = typeof rawRationale === "string" ? rawRationale.trim() : "";
+
+    return {
       id: `hook_${Date.now()}_${index}`,
-      hook: item.hook ?? "",
-      style: item.style ?? "未知",
-      score: typeof item.score === "number" ? item.score : 5,
-      reason: item.reason ?? "",
-    })
-  );
+      text,
+      styleTagId,
+      clickScore,
+      rationale,
+    };
+  });
 
   return hooks;
 }

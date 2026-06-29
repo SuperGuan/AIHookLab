@@ -2,13 +2,12 @@
 
 import { useState } from "react";
 import { Generation } from "@/lib/types";
-import { PLATFORMS, CONTENT_TYPES } from "@/lib/constants";
+import { PLATFORMS, CONTENT_TYPES, STYLE_LABELS } from "@/lib/constants";
 
 interface HistoryDrawerProps {
   open: boolean;
   onClose: () => void;
   generations: Generation[];
-  onToggleStar: (id: string) => void;
   onDelete: (id: string) => void;
   onClearAll: () => void;
 }
@@ -30,7 +29,6 @@ export default function HistoryDrawer({
   open,
   onClose,
   generations,
-  onToggleStar,
   onDelete,
   onClearAll,
 }: HistoryDrawerProps) {
@@ -38,10 +36,9 @@ export default function HistoryDrawer({
 
   if (!open) return null;
 
-  const sorted = [...generations].sort((a, b) => {
-    if (a.starred !== b.starred) return a.starred ? -1 : 1;
-    return new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime();
-  });
+  const sorted = [...generations].sort(
+    (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
+  );
 
   return (
     <>
@@ -105,25 +102,6 @@ export default function HistoryDrawer({
                       <button
                         onClick={(e) => {
                           e.stopPropagation();
-                          onToggleStar(gen.id);
-                        }}
-                        className={`rounded-lg p-1.5 transition-colors ${gen.starred ? "text-yellow-400" : "text-gray-600 hover:text-yellow-400"}`}
-                        aria-label={gen.starred ? "取消收藏" : "收藏"}
-                      >
-                        <svg
-                          width="16"
-                          height="16"
-                          viewBox="0 0 24 24"
-                          fill={gen.starred ? "currentColor" : "none"}
-                          stroke="currentColor"
-                          strokeWidth="2"
-                        >
-                          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                        </svg>
-                      </button>
-                      <button
-                        onClick={(e) => {
-                          e.stopPropagation();
                           onDelete(gen.id);
                         }}
                         className="rounded-lg p-1.5 text-gray-600 transition-colors hover:text-red-400"
@@ -139,16 +117,22 @@ export default function HistoryDrawer({
 
                   {expandedId === gen.id && (
                     <div className="mt-3 space-y-2 border-t border-dark-300 pt-3">
+                      {gen.context && gen.context.trim().length > 0 && (
+                        <div className="rounded-lg bg-dark-200 p-2.5 text-xs leading-relaxed text-gray-400">
+                          <span className="text-gray-500">补充信息：</span>
+                          {gen.context}
+                        </div>
+                      )}
                       {gen.hooks.map((h) => (
                         <div
                           key={h.id}
                           className="flex items-start gap-2 rounded-lg bg-dark-200 p-2.5"
                         >
                           <span className="shrink-0 mt-0.5 rounded-full bg-accent/20 px-1.5 py-0.5 text-[10px] font-medium text-accent">
-                            {h.style}
+                            {STYLE_LABELS[h.styleTagId] ?? h.styleTagId}
                           </span>
                           <p className="flex-1 text-xs leading-relaxed text-gray-300">
-                            {h.hook}
+                            {h.text}
                           </p>
                         </div>
                       ))}

@@ -2,11 +2,13 @@
 
 import { useState } from "react";
 import { HookResult } from "@/lib/types";
-import { STYLE_COLORS } from "@/lib/constants";
+import { STYLE_COLORS, STYLE_LABELS } from "@/lib/constants";
 
 interface HookCardProps {
   hook: HookResult;
   index: number;
+  isFavorite: boolean;
+  onToggleFavorite: (hook: HookResult) => void;
 }
 
 function scoreColor(score: number): string {
@@ -21,18 +23,19 @@ function scoreBg(score: number): string {
   return "bg-gray-500/10";
 }
 
-export default function HookCard({ hook, index }: HookCardProps) {
+export default function HookCard({ hook, index, isFavorite, onToggleFavorite }: HookCardProps) {
   const [copied, setCopied] = useState(false);
-  const styleClass = STYLE_COLORS[hook.style] ?? "bg-gray-500/20 text-gray-300";
+  const styleClass = STYLE_COLORS[hook.styleTagId] ?? "bg-gray-500/20 text-gray-300";
+  const styleLabel = STYLE_LABELS[hook.styleTagId] ?? hook.styleTagId;
 
   const handleCopy = async () => {
     try {
-      await navigator.clipboard.writeText(hook.hook);
+      await navigator.clipboard.writeText(hook.text);
       setCopied(true);
       setTimeout(() => setCopied(false), 1500);
     } catch {
       const textArea = document.createElement("textarea");
-      textArea.value = hook.hook;
+      textArea.value = hook.text;
       document.body.appendChild(textArea);
       textArea.select();
       document.execCommand("copy");
@@ -50,21 +53,39 @@ export default function HookCard({ hook, index }: HookCardProps) {
     >
       <div className="mb-3 flex items-center justify-between">
         <span className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${styleClass}`}>
-          {hook.style}
+          {styleLabel}
         </span>
-        <span
-          className={`flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-bold ${scoreBg(hook.score)} ${scoreColor(hook.score)}`}
-        >
-          ★ {hook.score}/10
-        </span>
+        <div className="flex items-center gap-2">
+          <span
+            className={`flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-bold ${scoreBg(hook.clickScore)} ${scoreColor(hook.clickScore)}`}
+          >
+            ★ {hook.clickScore}/10
+          </span>
+          <button
+            onClick={() => onToggleFavorite(hook)}
+            className={`rounded-lg p-1.5 transition-colors ${isFavorite ? "text-yellow-400" : "text-gray-600 hover:text-yellow-400"}`}
+            aria-label={isFavorite ? "取消收藏" : "收藏"}
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill={isFavorite ? "currentColor" : "none"}
+              stroke="currentColor"
+              strokeWidth="2"
+            >
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </button>
+        </div>
       </div>
 
       <p className="mb-3 text-[15px] leading-relaxed text-gray-100">
-        {hook.hook}
+        {hook.text}
       </p>
 
       <p className="mb-3 text-xs leading-relaxed text-gray-500">
-        💡 {hook.reason}
+        💡 {hook.rationale}
       </p>
 
       <button

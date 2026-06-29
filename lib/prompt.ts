@@ -1,5 +1,5 @@
 import { Platform, ContentType } from "./types";
-import { PLATFORMS, CONTENT_TYPES } from "./constants";
+import { PLATFORMS, CONTENT_TYPES, STYLE_TAGS } from "./constants";
 
 const PLATFORM_TIPS: Record<Platform, string> = {
   xiaohongshu:
@@ -16,16 +16,20 @@ const PLATFORM_TIPS: Record<Platform, string> = {
 export function buildPrompt(
   platform: Platform,
   contentType: ContentType,
-  topic: string
+  topic: string,
+  context?: string
 ) {
   const platformLabel = PLATFORMS.find((p) => p.value === platform)?.label ?? platform;
   const contentTypeLabel = CONTENT_TYPES.find((c) => c.value === contentType)?.label ?? contentType;
   const tip = PLATFORM_TIPS[platform];
+  const styleLines = STYLE_TAGS.map((t) => `- ${t.id}: ${t.label}`).join("\n");
 
   const system = `你是一位精通各平台爆款内容策略的文案专家。你的任务是根据用户给定的主题、平台和内容类型，生成10个不同风格的爆款开头hook。
 
 规则：
-1. 每个hook必须风格不同，覆盖以下风格类型：反转型、数字型、痛点型、好奇型、故事型、对比型、权威型、场景型、情绪型、挑战型
+1. 必须生成10条，且每条的角度/结构明显不同，禁止同义改写
+2. styleTagId 必须从以下固定枚举中选择（不要输出其他值）：
+${styleLines}
 2. hook必须适配目标平台的内容生态和用户习惯。${tip}
 3. 点击欲评分1-10，10为最强
 4. 严格以JSON数组格式返回，不要输出任何其他内容
@@ -33,16 +37,18 @@ export function buildPrompt(
 返回格式：
 [
   {
-    "hook": "hook文案",
-    "style": "风格标签",
-    "score": 8,
-    "reason": "推荐理由"
+    "text": "hook文案",
+    "styleTagId": "PAIN_POINT",
+    "clickScore": 8,
+    "rationale": "推荐理由"
   }
 ]`;
 
+  const contextLine = context && context.trim().length > 0 ? `\n补充信息：${context.trim()}` : "";
+
   const user = `主题：${topic}
 平台：${platformLabel}
-内容类型：${contentTypeLabel}`;
+内容类型：${contentTypeLabel}${contextLine}`;
 
   return { system, user };
 }

@@ -22,12 +22,12 @@ const VALID_CONTENT_TYPES: ContentType[] = [
 export async function POST(request: NextRequest) {
   try {
     const body: GenerateRequest = await request.json();
-    const { topic, platform, contentType } = body;
+    const { topic, platform, contentType, context } = body;
 
     // Validate topic
     if (!topic || typeof topic !== "string" || topic.trim().length === 0) {
       return NextResponse.json(
-        { error: "主题不能为空" },
+        { error: { code: "EMPTY_TOPIC", message: "主题不能为空" } },
         { status: 400 }
       );
     }
@@ -35,7 +35,7 @@ export async function POST(request: NextRequest) {
     // Validate platform
     if (!VALID_PLATFORMS.includes(platform)) {
       return NextResponse.json(
-        { error: "无效的平台选择" },
+        { error: { code: "INVALID_PLATFORM", message: "无效的平台选择" } },
         { status: 400 }
       );
     }
@@ -43,7 +43,17 @@ export async function POST(request: NextRequest) {
     // Validate contentType
     if (!VALID_CONTENT_TYPES.includes(contentType)) {
       return NextResponse.json(
-        { error: "无效的内容类型选择" },
+        { error: { code: "INVALID_CONTENT_TYPE", message: "无效的内容类型选择" } },
+        { status: 400 }
+      );
+    }
+
+    if (
+      context !== undefined &&
+      (typeof context !== "string" || context.length > 200)
+    ) {
+      return NextResponse.json(
+        { error: { code: "INVALID_CONTEXT", message: "补充信息需为 0-200 字" } },
         { status: 400 }
       );
     }
@@ -52,20 +62,36 @@ export async function POST(request: NextRequest) {
     const apiKey = process.env.DEEPSEEK_API_KEY;
     if (!apiKey || apiKey.trim().length === 0) {
       return NextResponse.json(
-        { error: "API key not configured. Please set DEEPSEEK_API_KEY in .env.local" },
-        { status: 422 }
+        {
+          error: {
+            code: "MISSING_API_KEY",
+            message: "未配置 DeepSeek API Key",
+            action:
+              "本地：在 web/aihooklab/.env.local 添加 DEEPSEEK_API_KEY=your_key 并重启 dev server；部署到 Vercel：在 Project Settings → Environment Variables 配置同名变量",
+          },
+        },
+        { status: 500 }
       );
     }
 
     // Build prompt and call LLM
-    const { system, user } = buildPrompt(platform, contentType, topic.trim());
+    const { system, user } = buildPrompt(
+      platform,
+      contentType,
+      topic.trim(),
+      typeof context === "string" ? context.trim() : undefined
+    );
     const hooks = await callLLM(system, user, apiKey);
 
-    return NextResponse.json({ hooks });
+    const model = process.env.DEEPSEEK_MODEL?.trim() || "deepseek-v4-flash";
+    return NextResponse.json({ items: hooks, meta: { model } });
   } catch (error) {
     console.error("Generate error:", error);
     const message =
       error instanceof Error ? error.message : "Generation failed";
-    return NextResponse.json({ error: message }, { status: 500 });
+    return NextResponse.json(
+      { error: { code: "INTERNAL_ERROR", message } },
+      { status: 500 }
+    );
   }
 }
