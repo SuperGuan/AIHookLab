@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { GenerateRequest, Platform, ContentType } from "@/lib/types";
 import { buildPrompt } from "@/lib/prompt";
-import { callGLM } from "@/lib/glm";
+import { callLLM } from "@/lib/llm";
 
 const VALID_PLATFORMS: Platform[] = [
   "xiaohongshu",
@@ -49,17 +49,17 @@ export async function POST(request: NextRequest) {
     }
 
     // Check API key
-    const apiKey = process.env.GLM_API_KEY;
+    const apiKey = process.env.DEEPSEEK_API_KEY;
     if (!apiKey || apiKey.trim().length === 0) {
       return NextResponse.json(
-        { error: "API key not configured. Please set GLM_API_KEY in .env.local" },
+        { error: "API key not configured. Please set DEEPSEEK_API_KEY in .env.local" },
         { status: 422 }
       );
     }
 
-    // Build prompt and call GLM
+    // Build prompt and call LLM
     const { system, user } = buildPrompt(platform, contentType, topic.trim());
-    const hooks = await callGLM(system, user, apiKey);
+    const hooks = await callLLM(system, user, apiKey);
 
     return NextResponse.json({ hooks });
   } catch (error) {
