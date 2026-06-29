@@ -1,0 +1,14 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "b0ea55611cdf63ee01d43a65aaac1416c45762e4",
+  "prompts": {},
+  "humans": {
+    "h_c52f115f65b8f6": {
+      "author": "guanwenwei <guanwenwei@bytedance.com>"
+    }
+  },
+  "attestation_metadata": {},
+  "remote_transcripts": {}
+}
