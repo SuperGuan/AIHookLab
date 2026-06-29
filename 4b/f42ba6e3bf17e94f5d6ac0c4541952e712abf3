@@ -1,0 +1,1411 @@
+web/aihooklab/lib/constants.ts
+  s_e9d7817aa6c73d::t_4be62ac97e4589 1,19-50 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4276fc6e52bc6d667a3cde","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":1},{"Range":[19,50]}]}]}
+web/aihooklab/lib/favorites.ts
+  s_e9d7817aa6c73d::t_9daf65b68b6354 1-67 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4277516e52bc6d667a3db4","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,67]}]}]}
+web/aihooklab/components/HookGrid.tsx
+  s_e9d7817aa6c73d::t_08238b70ea9844 8-9,12,19-25 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a42777c6e52bc6d667a3e11","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[8,9]},{"Single":12},{"Range":[19,25]}]}]}
+web/aihooklab/lib/storage.ts
+  s_e9d7817aa6c73d::t_fa124593b59a10 1-2,4-5,8-69,71-73,75,79-90,94-107,115 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a42773a6e52bc6d667a3d7a","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,2]},{"Range":[4,5]},{"Range":[8,69]},{"Range":[71,73]},{"Single":75},{"Range":[79,90]},{"Range":[94,107]},{"Single":115}]}]}
+  s_e9d7817aa6c73d::t_4324e2dab25f8a 91-93 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4278216e52bc6d667a3ef8","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[91,93]}]}]}
+web/aihooklab/components/Header.tsx
+  s_e9d7817aa6c73d::t_19890af06fcc62 5,8,14,17-31,33-46 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a42779d6e52bc6d667a3e51","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":5},{"Single":8},{"Single":14},{"Range":[17,31]},{"Range":[33,46]}]}]}
+web/aihooklab/app/page.tsx
+  s_e9d7817aa6c73d::t_bac2f087a461c7 4-6,11-13,19-28,32,36,51,55,57-62,69,76,84-91,105,123-126,140-144,149-150,155-161 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4277bf6e52bc6d667a3e8f","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[4,6]},{"Range":[11,13]},{"Range":[19,28]},{"Single":32},{"Single":36},{"Single":51},{"Single":55},{"Range":[57,62]},{"Single":69},{"Single":76},{"Range":[84,91]},{"Single":105},{"Range":[123,126]},{"Range":[140,144]},{"Range":[149,150]},{"Range":[155,161]}]}]}
+  s_e9d7817aa6c73d::t_6d020919be6096 110,113 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4277e26e52bc6d667a3ece","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":110},{"Single":113}]}]}
+web/aihooklab/components/HistoryDrawer.tsx
+  s_e9d7817aa6c73d::t_f443d44191c05d 5,39-41,120-125,132,135 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4277ab6e52bc6d667a3e6f","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":5},{"Range":[39,41]},{"Range":[120,125]},{"Single":132},{"Single":135}]}]}
+web/aihooklab/components/InputPanel.tsx
+  s_e9d7817aa6c73d::t_6541ba0ef76ab0 8-13,19,26-31,88-106 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a42775f6e52bc6d667a3dd2","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[8,13]},{"Single":19},{"Range":[26,31]},{"Range":[88,106]}]}]}
+web/aihooklab/.gitignore
+  s_e9d7817aa6c73d::t_0ec9eaff6a1ef8 35-36 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a427e286e52bc6d667a4028","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[35,36]}]}]}
+web/aihooklab/lib/types.ts
+  s_e9d7817aa6c73d::t_7d14902dc7d29a 41-47 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a42774a6e52bc6d667a3d97","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[41,47]}]}]}
+  s_e9d7817aa6c73d::t_adb3919a815eb9 5-16,19-22,29,37 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4276f36e52bc6d667a3cc1","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[5,16]},{"Range":[19,22]},{"Single":29},{"Single":37}]}]}
+web/aihooklab/lib/llm.ts
+  s_e9d7817aa6c73d::t_61869d3d3d1671 5,37 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a427b396e52bc6d667a3f88","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":5},{"Single":37}]}]}
+  s_e9d7817aa6c73d::t_464ce91ec252e7 1-2,68-92,94-99 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4277146e52bc6d667a3d19","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,2]},{"Range":[68,92]},{"Range":[94,99]}]}]}
+web/aihooklab/components/HookCard.tsx
+  s_e9d7817aa6c73d::t_75d7e7ced715a7 5,10-11,26,28-29,33,38,56,58-80,84,88 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a42776f6e52bc6d667a3df1","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":5},{"Range":[10,11]},{"Single":26},{"Range":[28,29]},{"Single":33},{"Single":38},{"Single":56},{"Range":[58,80]},{"Single":84},{"Single":88}]}]}
+web/aihooklab/components/FavoritesDrawer.tsx
+  s_e9d7817aa6c73d::t_40af462c3af706 1-149 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4277876e52bc6d667a3e31","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[1,149]}]}]}
+web/aihooklab/app/layout.tsx
+  s_e9d7817aa6c73d::t_9cdea2e511d88d 8 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4277d86e52bc6d667a3eb0","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":8}]}]}
+web/aihooklab/lib/prompt.ts
+  s_e9d7817aa6c73d::t_17252a6f5dd28c 2,19-20,25,30-32,40-43,47-48,51 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4277086e52bc6d667a3cfb","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":2},{"Range":[19,20]},{"Single":25},{"Range":[30,32]},{"Range":[40,43]},{"Range":[47,48]},{"Single":51}]}]}
+web/aihooklab/app/api/generate/route.ts
+  s_e9d7817aa6c73d::t_523f2c2b1b3708 25,46-56,65-73,78-83,92-95 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a42771f6e52bc6d667a3d38","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":25},{"Range":[46,56]},{"Range":[65,73]},{"Range":[78,83]},{"Range":[92,95]}]}]}
+  s_e9d7817aa6c73d::t_2e899ab8fb063b 30,38 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a42772b6e52bc6d667a3d59","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":30},{"Single":38}]}]}
+  s_e9d7817aa6c73d::t_49fd0a5c73f520 86-87 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a427b416e52bc6d667a3fa7","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Range":[86,87]}]}]}
+web/aihooklab/.env.example
+  s_e9d7817aa6c73d::t_d3ccd269572b6f 3 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a427b496e52bc6d667a3fc8","tool_type":"agent","tool_id":"apply_patch","line_ranges":[{"Single":3}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "4bf42ba6e3bf17e94f5d6ac0c4541952e712abf3",
+  "prompts": {},
+  "humans": {
+    "h_c52f115f65b8f6": {
+      "author": "guanwenwei <guanwenwei@bytedance.com>"
+    }
+  },
+  "sessions": {
+    "s_e9d7817aa6c73d": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a4274b76e52bc6d667a3bee",
+        "model": "gpt-5.2__dev"
+      },
+      "human_author": "guanwenwei <guanwenwei@bytedance.com>"
+    }
+  },
+  "attestation_metadata": {
+    "web/aihooklab/.env.example": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_d3ccd269572b6f",
+        "line_ranges": [
+          {
+            "Single": 3
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a427b496e52bc6d667a3fc8",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/.gitignore": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_0ec9eaff6a1ef8",
+        "line_ranges": [
+          {
+            "Range": [
+              35,
+              36
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a427e286e52bc6d667a4028",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  35,
+                  36
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/app/api/generate/route.ts": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_523f2c2b1b3708",
+        "line_ranges": [
+          {
+            "Single": 25
+          },
+          {
+            "Range": [
+              46,
+              56
+            ]
+          },
+          {
+            "Range": [
+              65,
+              73
+            ]
+          },
+          {
+            "Range": [
+              78,
+              83
+            ]
+          },
+          {
+            "Range": [
+              92,
+              95
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a42771f6e52bc6d667a3d38",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 25
+              },
+              {
+                "Range": [
+                  46,
+                  56
+                ]
+              },
+              {
+                "Range": [
+                  65,
+                  73
+                ]
+              },
+              {
+                "Range": [
+                  78,
+                  83
+                ]
+              },
+              {
+                "Range": [
+                  92,
+                  95
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_e9d7817aa6c73d::t_2e899ab8fb063b",
+        "line_ranges": [
+          {
+            "Single": 30
+          },
+          {
+            "Single": 38
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a42772b6e52bc6d667a3d59",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 30
+              },
+              {
+                "Single": 38
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_e9d7817aa6c73d::t_49fd0a5c73f520",
+        "line_ranges": [
+          {
+            "Range": [
+              86,
+              87
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a427b416e52bc6d667a3fa7",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  86,
+                  87
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/app/layout.tsx": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_9cdea2e511d88d",
+        "line_ranges": [
+          {
+            "Single": 8
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4277d86e52bc6d667a3eb0",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 8
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/app/page.tsx": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_bac2f087a461c7",
+        "line_ranges": [
+          {
+            "Range": [
+              4,
+              6
+            ]
+          },
+          {
+            "Range": [
+              11,
+              13
+            ]
+          },
+          {
+            "Range": [
+              19,
+              28
+            ]
+          },
+          {
+            "Single": 32
+          },
+          {
+            "Single": 36
+          },
+          {
+            "Single": 51
+          },
+          {
+            "Single": 55
+          },
+          {
+            "Range": [
+              57,
+              62
+            ]
+          },
+          {
+            "Single": 69
+          },
+          {
+            "Single": 76
+          },
+          {
+            "Range": [
+              84,
+              91
+            ]
+          },
+          {
+            "Single": 105
+          },
+          {
+            "Range": [
+              123,
+              126
+            ]
+          },
+          {
+            "Range": [
+              140,
+              144
+            ]
+          },
+          {
+            "Range": [
+              149,
+              150
+            ]
+          },
+          {
+            "Range": [
+              155,
+              161
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4277bf6e52bc6d667a3e8f",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "Range": [
+                  11,
+                  13
+                ]
+              },
+              {
+                "Range": [
+                  19,
+                  28
+                ]
+              },
+              {
+                "Single": 32
+              },
+              {
+                "Single": 36
+              },
+              {
+                "Single": 51
+              },
+              {
+                "Single": 55
+              },
+              {
+                "Range": [
+                  57,
+                  62
+                ]
+              },
+              {
+                "Single": 69
+              },
+              {
+                "Single": 76
+              },
+              {
+                "Range": [
+                  84,
+                  91
+                ]
+              },
+              {
+                "Single": 105
+              },
+              {
+                "Range": [
+                  123,
+                  126
+                ]
+              },
+              {
+                "Range": [
+                  140,
+                  144
+                ]
+              },
+              {
+                "Range": [
+                  149,
+                  150
+                ]
+              },
+              {
+                "Range": [
+                  155,
+                  161
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_e9d7817aa6c73d::t_6d020919be6096",
+        "line_ranges": [
+          {
+            "Single": 110
+          },
+          {
+            "Single": 113
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4277e26e52bc6d667a3ece",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 110
+              },
+              {
+                "Single": 113
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/components/FavoritesDrawer.tsx": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_40af462c3af706",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              149
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4277876e52bc6d667a3e31",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  149
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/components/Header.tsx": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_19890af06fcc62",
+        "line_ranges": [
+          {
+            "Single": 5
+          },
+          {
+            "Single": 8
+          },
+          {
+            "Single": 14
+          },
+          {
+            "Range": [
+              17,
+              31
+            ]
+          },
+          {
+            "Range": [
+              33,
+              46
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a42779d6e52bc6d667a3e51",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 5
+              },
+              {
+                "Single": 8
+              },
+              {
+                "Single": 14
+              },
+              {
+                "Range": [
+                  17,
+                  31
+                ]
+              },
+              {
+                "Range": [
+                  33,
+                  46
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/components/HistoryDrawer.tsx": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_f443d44191c05d",
+        "line_ranges": [
+          {
+            "Single": 5
+          },
+          {
+            "Range": [
+              39,
+              41
+            ]
+          },
+          {
+            "Range": [
+              120,
+              125
+            ]
+          },
+          {
+            "Single": 132
+          },
+          {
+            "Single": 135
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4277ab6e52bc6d667a3e6f",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 5
+              },
+              {
+                "Range": [
+                  39,
+                  41
+                ]
+              },
+              {
+                "Range": [
+                  120,
+                  125
+                ]
+              },
+              {
+                "Single": 132
+              },
+              {
+                "Single": 135
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/components/HookCard.tsx": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_75d7e7ced715a7",
+        "line_ranges": [
+          {
+            "Single": 5
+          },
+          {
+            "Range": [
+              10,
+              11
+            ]
+          },
+          {
+            "Single": 26
+          },
+          {
+            "Range": [
+              28,
+              29
+            ]
+          },
+          {
+            "Single": 33
+          },
+          {
+            "Single": 38
+          },
+          {
+            "Single": 56
+          },
+          {
+            "Range": [
+              58,
+              80
+            ]
+          },
+          {
+            "Single": 84
+          },
+          {
+            "Single": 88
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a42776f6e52bc6d667a3df1",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 5
+              },
+              {
+                "Range": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "Single": 26
+              },
+              {
+                "Range": [
+                  28,
+                  29
+                ]
+              },
+              {
+                "Single": 33
+              },
+              {
+                "Single": 38
+              },
+              {
+                "Single": 56
+              },
+              {
+                "Range": [
+                  58,
+                  80
+                ]
+              },
+              {
+                "Single": 84
+              },
+              {
+                "Single": 88
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/components/HookGrid.tsx": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_08238b70ea9844",
+        "line_ranges": [
+          {
+            "Range": [
+              8,
+              9
+            ]
+          },
+          {
+            "Single": 12
+          },
+          {
+            "Range": [
+              19,
+              25
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a42777c6e52bc6d667a3e11",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "Single": 12
+              },
+              {
+                "Range": [
+                  19,
+                  25
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/components/InputPanel.tsx": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_6541ba0ef76ab0",
+        "line_ranges": [
+          {
+            "Range": [
+              8,
+              13
+            ]
+          },
+          {
+            "Single": 19
+          },
+          {
+            "Range": [
+              26,
+              31
+            ]
+          },
+          {
+            "Range": [
+              88,
+              106
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a42775f6e52bc6d667a3dd2",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  8,
+                  13
+                ]
+              },
+              {
+                "Single": 19
+              },
+              {
+                "Range": [
+                  26,
+                  31
+                ]
+              },
+              {
+                "Range": [
+                  88,
+                  106
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/lib/constants.ts": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_4be62ac97e4589",
+        "line_ranges": [
+          {
+            "Single": 1
+          },
+          {
+            "Range": [
+              19,
+              50
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4276fc6e52bc6d667a3cde",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 1
+              },
+              {
+                "Range": [
+                  19,
+                  50
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/lib/favorites.ts": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_9daf65b68b6354",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              67
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4277516e52bc6d667a3db4",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  67
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/lib/llm.ts": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_61869d3d3d1671",
+        "line_ranges": [
+          {
+            "Single": 5
+          },
+          {
+            "Single": 37
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a427b396e52bc6d667a3f88",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 5
+              },
+              {
+                "Single": 37
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_e9d7817aa6c73d::t_464ce91ec252e7",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              2
+            ]
+          },
+          {
+            "Range": [
+              68,
+              92
+            ]
+          },
+          {
+            "Range": [
+              94,
+              99
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4277146e52bc6d667a3d19",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "Range": [
+                  68,
+                  92
+                ]
+              },
+              {
+                "Range": [
+                  94,
+                  99
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/lib/prompt.ts": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_17252a6f5dd28c",
+        "line_ranges": [
+          {
+            "Single": 2
+          },
+          {
+            "Range": [
+              19,
+              20
+            ]
+          },
+          {
+            "Single": 25
+          },
+          {
+            "Range": [
+              30,
+              32
+            ]
+          },
+          {
+            "Range": [
+              40,
+              43
+            ]
+          },
+          {
+            "Range": [
+              47,
+              48
+            ]
+          },
+          {
+            "Single": 51
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4277086e52bc6d667a3cfb",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Single": 2
+              },
+              {
+                "Range": [
+                  19,
+                  20
+                ]
+              },
+              {
+                "Single": 25
+              },
+              {
+                "Range": [
+                  30,
+                  32
+                ]
+              },
+              {
+                "Range": [
+                  40,
+                  43
+                ]
+              },
+              {
+                "Range": [
+                  47,
+                  48
+                ]
+              },
+              {
+                "Single": 51
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/lib/storage.ts": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_fa124593b59a10",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              2
+            ]
+          },
+          {
+            "Range": [
+              4,
+              5
+            ]
+          },
+          {
+            "Range": [
+              8,
+              69
+            ]
+          },
+          {
+            "Range": [
+              71,
+              73
+            ]
+          },
+          {
+            "Single": 75
+          },
+          {
+            "Range": [
+              79,
+              90
+            ]
+          },
+          {
+            "Range": [
+              94,
+              107
+            ]
+          },
+          {
+            "Single": 115
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a42773a6e52bc6d667a3d7a",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "Range": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "Range": [
+                  8,
+                  69
+                ]
+              },
+              {
+                "Range": [
+                  71,
+                  73
+                ]
+              },
+              {
+                "Single": 75
+              },
+              {
+                "Range": [
+                  79,
+                  90
+                ]
+              },
+              {
+                "Range": [
+                  94,
+                  107
+                ]
+              },
+              {
+                "Single": 115
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_e9d7817aa6c73d::t_4324e2dab25f8a",
+        "line_ranges": [
+          {
+            "Range": [
+              91,
+              93
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4278216e52bc6d667a3ef8",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  91,
+                  93
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "web/aihooklab/lib/types.ts": [
+      {
+        "hash": "s_e9d7817aa6c73d::t_7d14902dc7d29a",
+        "line_ranges": [
+          {
+            "Range": [
+              41,
+              47
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a42774a6e52bc6d667a3d97",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  41,
+                  47
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "hash": "s_e9d7817aa6c73d::t_adb3919a815eb9",
+        "line_ranges": [
+          {
+            "Range": [
+              5,
+              16
+            ]
+          },
+          {
+            "Range": [
+              19,
+              22
+            ]
+          },
+          {
+            "Single": 29
+          },
+          {
+            "Single": 37
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4276f36e52bc6d667a3cc1",
+            "tool_type": "agent",
+            "tool_id": "apply_patch",
+            "line_ranges": [
+              {
+                "Range": [
+                  5,
+                  16
+                ]
+              },
+              {
+                "Range": [
+                  19,
+                  22
+                ]
+              },
+              {
+                "Single": 29
+              },
+              {
+                "Single": 37
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_e9d7817aa6c73d": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_08238b70ea9844": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_0ec9eaff6a1ef8": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_17252a6f5dd28c": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_19890af06fcc62": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_2e899ab8fb063b": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_40af462c3af706": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_4324e2dab25f8a": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_464ce91ec252e7": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_49fd0a5c73f520": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_4be62ac97e4589": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_523f2c2b1b3708": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_61869d3d3d1671": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_6541ba0ef76ab0": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_6d020919be6096": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_75d7e7ced715a7": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_7d14902dc7d29a": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_9cdea2e511d88d": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_9daf65b68b6354": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_adb3919a815eb9": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_bac2f087a461c7": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_d3ccd269572b6f": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_f443d44191c05d": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_e9d7817aa6c73d::t_fa124593b59a10": {
+      "tool": "trae",
+      "conversation_id": "6a4274b76e52bc6d667a3bee",
+      "session_id": "6a4274b76e52bc6d667a3bee",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
